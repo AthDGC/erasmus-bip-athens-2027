@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://athdgc.github.io/erasmus-bip-athens-2027/sitemap.xml
