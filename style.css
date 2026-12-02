@@ -70,3 +70,9 @@ footer{border-top:1px solid var(--ink);margin-top:3rem}
 .phasebox{padding:.2rem 0 .2rem 2rem;border-left:1px solid var(--ink)}
 .phasebox h3{margin:.2rem 0 .1rem}
 .phasebox p{margin:.1rem 0 1.2rem}
+
+/* University of Athens 190 years logo */
+.uoa{flex-basis:100%;display:block;line-height:0}
+.uoa img{height:50px;width:auto;max-width:100%}
+.flogos img[src$="uoa_190.png"],.inst img[src$="uoa_190.png"]{height:96px;width:auto}
+@media (max-width:520px){.uoa img{height:40px}}
